@@ -17,10 +17,10 @@ Chat+ opens the Synology Chat web app from your own NAS and draws a new interfac
 **Keyboard first**
 - ⌘T jumps to any conversation by name or username, unread first · ⌃Tab cycles recent ones
 - ⌥↑ / ⌥↓ the conversation above or below · ⌥⇧↑ / ⌥⇧↓ the next one with something unread
-- ⌃⌥Space brings Chat+ forward from any app, with the switcher open (change it or turn it off in Settings)
-- ⌘⇧T opens the threads you follow; arrows and Enter take you through them
+- ⌃⇧Space brings Chat+ forward from any app, with the switcher open (change it or turn it off in Settings)
+- ⇧⌘T opens the threads you follow; arrows and Enter take you through them
 - ⌘F searches this conversation, ⇧⌘F everywhere (`from:` `in:` `has:`)
-- ⌘⇧J your downloads · ⌘⇧A your Synology apps · ⌘/ lists every shortcut
+- ⇧⌘J your downloads · ⇧⌘A your Synology apps · ⌘/ lists every shortcut
 
 <p>
   <picture><source media="(prefers-color-scheme: dark)" srcset="images/switcher-dark.png"><img width="49%" alt="The ⌘T switcher filtering conversations as you type" src="images/switcher-light.png"></picture>
@@ -39,7 +39,7 @@ Chat+ opens the Synology Chat web app from your own NAS and draws a new interfac
 - Select text for the format bar, or use ⌘B, ⌘I and friends; lists, quotes, `[named links](…)` and times shown in each reader's time zone
 - Hide a spoiler with `||two bars||`; it shows when clicked
 - Code blocks are syntax-highlighted: name the language (```` ```js ````, `sql`, `py`, `bash`…) or let Chat+ guess, mark lines with ```` ```js {2-3} ````, number them with ```` ```js {#} ````
-- Mentions and pasted links become tidy chips right in the message box; ⌘⇧V pastes plain text
+- Mentions and pasted links become tidy chips right in the message box; ⇧⌘V pastes plain text
 - Name a group in the channel purpose (`@fe-team = mia, leo`) and mention everyone at once
 - Take a screenshot of part of the screen from the message box; it lands in your attachments
 - GIFs: search GIPHY from the GIF button or `/gif`, and keep your favorites
@@ -60,7 +60,7 @@ Chat+ opens the Synology Chat web app from your own NAS and draws a new interfac
 
 **Getting things done**
 - Today's and tomorrow's Synology Calendar events next to the message box, or a full month view: `/calendar`
-- A focus timer in the sidebar: `/focus 25` or ⌥⌘F
+- A focus timer in the sidebar: `/focus 25` or ⌥⌘K
 - Chat+ Music: internet radio while you work, with your own stations (off until you turn it on)
 - Schedule a message by typing the time (`fri 10:00`, `tomorrow`, `30m`), and set reminders on any message
 - Slash commands with hints as you type: `/schedule`, `/poll` (people vote with one click), `/collapse` for long conversations, `/purpose`, `/invite`, `/leave`, plus Synology's own
@@ -102,7 +102,7 @@ Chat+ opens the Synology Chat web app from your own NAS and draws a new interfac
 - **Notifications.** The Dock badge, bounce and sound work out of the box. Allow Chat+ in **System Settings → Notifications** and new messages show as regular notifications with the Chat+ icon; clicking one opens that message. If macOS doesn't show them, turn on pop-up banners in Settings: they then come through Script Editor, and clicking one still opens the message.
 - **Your data stays local.** Sections, drafts, reminders and settings are kept on your Mac. Besides your NAS, Chat+ contacts GitHub to check for updates and, only when you use them, Atlassian (your token), GIPHY (GIF search and previews) and the radio stations you play.
 - **Updates.** Once a day Chat+ asks GitHub whether a newer release exists; nothing about you is sent. A new version downloads in the background, then Chat+ offers to restart into it. Use **Check for Updates…** in the app menu any time, or untick **Check for Updates Automatically**.
-- **Switching back.** ⌘⇧U toggles Synology's classic interface at any time.
+- **Switching back.** ⇧⌘U toggles Synology's classic interface at any time.
 
 ## License
 
