@@ -66,7 +66,7 @@ Chat+ opens the Synology Chat web app from your own NAS and draws a new interfac
 - Slash commands with hints as you type: `/schedule`, `/poll` (people vote with one click), `/collapse` for long conversations, `/purpose`, `/invite`, `/leave`, plus Synology's own
 - ⌘I shows a conversation's files, links and members; create channels, invite people or leave from Chat+
 - Right-click a message for quick reactions and every message action
-- Downloads go straight to your Downloads folder, with progress in the header
+- Downloads go straight to your Downloads folder, with progress at the top of the sidebar
 
 <p>
   <picture><source media="(prefers-color-scheme: dark)" srcset="images/calendar-dark.png"><img width="49%" alt="Today's events from Synology Calendar, grouped by calendar" src="images/calendar-light.png"></picture>
