@@ -95,7 +95,7 @@ Chat+ opens the Synology Chat web app from your own NAS and draws a new interfac
 4. The app isn't notarized by Apple yet, so the first time macOS blocks it: open **System Settings → Privacy & Security** and click **Open Anyway**.
 5. Enter your Chat address, for example `https://nas.example.com/chat/` or `https://example.synology.me:5001/chat/`, then sign in as usual. You can change it later from the app menu.
 
-**Requirements:** macOS 12 or later (Apple silicon or Intel), and a Synology NAS running Synology Chat Server that your Mac can reach. The Liquid Glass sidebar needs macOS 26 or later.
+**Requirements:** macOS 13 or later (Apple silicon or Intel), and a Synology NAS running Synology Chat Server that your Mac can reach. The Liquid Glass sidebar needs macOS 26 or later.
 
 ## Good to know
 
