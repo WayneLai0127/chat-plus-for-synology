@@ -42,10 +42,12 @@ Chat+ opens the Synology Chat web app from your own NAS and draws a new interfac
 - Mentions and pasted links become tidy chips right in the message box; ⇧⌘V pastes plain text
 - Name a group in the channel purpose (`@fe-team = mia, leo`) and mention everyone at once
 - Take a screenshot of part of the screen from the message box; it lands in your attachments
+- Click a picture before sending to draw on it, add text, number steps or hide parts of it
 - GIFs: search GIPHY from the GIF button or `/gif`, and keep your favorites
 
 **Links and previews**
 - Jira, Confluence, GitHub, Bitbucket, Google Docs and more become tidy chips; long URLs are shortened
+- Copy a link to any message: pasted, it shows the channel, author and start of the message, and a click jumps there
 - Shared HTML pages, PDFs, CSV tables, audio and video open in place; pictures zoom
 - With your own Atlassian token (optional):
   - live ticket titles and status, with details when you point at one
