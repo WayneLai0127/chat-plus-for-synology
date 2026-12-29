@@ -28,7 +28,7 @@ Chat+ opens the Synology Chat web app from your own NAS and draws a new interfac
 </p>
 
 **A calmer interface**
-- A Liquid Glass sidebar you can resize or hide, message bubbles or a compact layout, light and dark themes, in your Mac's language
+- A Liquid Glass sidebar on the left or right that you can resize or hide (⌘S); hidden, it floats out when the pointer reaches the window's edge; message bubbles or a compact layout, light and dark themes, in your Mac's language
 - Your own sidebar sections: drag conversations in and into order, fold a section to its unread ones, mark a whole section as read
 - A threads inbox across all conversations, and drafts that survive restarts
 - Bot posts made of `Key: value` lines become cards; runs of bot posts fold together
@@ -80,7 +80,7 @@ Chat+ opens the Synology Chat web app from your own NAS and draws a new interfac
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/how-dark.png"><img alt="Chat+ runs inside the official Synology Chat web app, which talks only to your NAS" src="images/how-light.png"></picture>
 
 - The window only ever shows your NAS. Other links open in your browser.
-- You sign in on DSM's own page. Chat+ saves your password only if you turn on Touch ID sign-in: it is then encrypted with a key in this Mac's Keychain, used only for your NAS, and never without Touch ID.
+- What you type on Chat+'s sign-in screen goes only to your NAS's own DSM sign-in page, which does the signing in. For other ways to sign in, Chat+ shows that page itself. Chat+ saves your password only if you turn on Touch ID sign-in: it is then encrypted with a key in this Mac's Keychain, used only for your NAS, and never without Touch ID.
 - Server and web-app updates from Synology reach Chat+ automatically.
 - Your DSM sign-in is kept encrypted on disk with a key in your macOS Keychain.
 - The optional Atlassian token is encrypted the same way and sent only to Atlassian.
@@ -95,7 +95,7 @@ Chat+ opens the Synology Chat web app from your own NAS and draws a new interfac
    ```
 3. Open the disk image and drag **Chat+ for Synology** to Applications.
 4. The app isn't notarized by Apple yet, so the first time macOS blocks it: open **System Settings → Privacy & Security** and click **Open Anyway**.
-5. Enter your Chat address, for example `https://nas.example.com/chat/` or `https://example.synology.me:5001/chat/`, then sign in as usual. You can change it later from the app menu.
+5. Enter your Chat address, for example `https://nas.example.com/chat/` or `https://example.synology.me:5001/chat/`, with your Synology account and password. You can change it later from the app menu.
 
 **Requirements:** macOS 13 or later (Apple silicon or Intel), and a Synology NAS running Synology Chat Server that your Mac can reach. The Liquid Glass sidebar needs macOS 26 or later.
 
