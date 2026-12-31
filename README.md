@@ -33,7 +33,8 @@ Chat+ opens the Synology Chat web app from your own NAS and draws a new interfac
 - A threads inbox across all conversations, and drafts that survive restarts
 - Bot posts made of `Key: value` lines become cards; runs of bot posts fold together
 - See who's typing, with their pictures above the message box
-- An optional menu bar icon: a red dot for unread messages, and a quick switcher one click away
+- Unread conversations out of view are counted at the edge of the sidebar; click the count to scroll to them
+- An optional menu bar icon with a quick switcher: a grey dot for unread messages, red for mentions and direct messages
 
 **Writing**
 - Select text for the format bar, or use ⌘B, ⌘I and friends; lists, quotes, `[named links](…)` and times shown in each reader's time zone
